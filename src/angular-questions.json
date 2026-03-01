@@ -1,0 +1,177 @@
+[
+  {
+    "id": 74,
+    "question": "What is Angular?",
+    "answer": "Angular is a TypeScript-based open-source front-end framework by Google for building single-page applications. It provides a complete solution with routing, forms, HTTP, and more built-in."
+  },
+  {
+    "id": 75,
+    "question": "What is a Component in Angular?",
+    "answer": "A component is the basic building block of an Angular app. It consists of a TypeScript class, an HTML template, and CSS styles, decorated with @Component."
+  },
+  {
+    "id": 76,
+    "question": "What is a Module in Angular?",
+    "answer": "A module is a container for components, directives, pipes, and services. Every Angular app has at least one root module — AppModule — decorated with @NgModule."
+  },
+  {
+    "id": 77,
+    "question": "What is data binding in Angular?",
+    "answer": "Data binding is the synchronization between the component and the DOM. Types: Interpolation {{ }}, Property binding [ ], Event binding ( ), and Two-way binding [( )]."
+  },
+  {
+    "id": 78,
+    "question": "What is two-way data binding?",
+    "answer": "It syncs data between the component and the template in both directions using [(ngModel)]. Changes in the UI update the component and vice versa."
+  },
+  {
+    "id": 79,
+    "question": "What is a Directive in Angular?",
+    "answer": "Directives are instructions in the DOM. Types: Component directives (with template), Structural directives (*ngIf, *ngFor), and Attribute directives (ngClass, ngStyle)."
+  },
+  {
+    "id": 80,
+    "question": "What is the difference between *ngIf and *ngSwitch?",
+    "answer": "*ngIf conditionally adds/removes a single element. *ngSwitch is used when you have multiple conditions, similar to a switch-case statement."
+  },
+  {
+    "id": 81,
+    "question": "What is a Pipe in Angular?",
+    "answer": "A pipe transforms data in the template. Built-in pipes include: date, currency, uppercase, lowercase, json, async. You can also create custom pipes."
+  },
+  {
+    "id": 82,
+    "question": "What is the Angular CLI?",
+    "answer": "A command-line interface tool to create, build, test, and deploy Angular apps. Common commands: ng new, ng generate, ng serve, ng build, ng test."
+  },
+  {
+    "id": 83,
+    "question": "What is interpolation in Angular?",
+    "answer": "Interpolation uses {{ expression }} syntax to embed component property values into the HTML template. e.g. <h1>Hello {{ name }}</h1>"
+  },
+  {
+    "id": 84,
+    "question": "What is Dependency Injection in Angular?",
+    "answer": "A design pattern where Angular's injector provides dependencies (services) to components rather than components creating them. Promotes reusability and testability."
+  },
+  {
+    "id": 85,
+    "question": "What is a Service in Angular?",
+    "answer": "A class decorated with @Injectable that contains business logic, data fetching, or shared state. Services are singleton by default when provided in root."
+  },
+  {
+    "id": 86,
+    "question": "What is the difference between providedIn: 'root' and providing in a module?",
+    "answer": "providedIn: 'root' creates a single app-wide singleton and is tree-shakable. Providing in a module creates an instance scoped to that module and its children."
+  },
+  {
+    "id": 87,
+    "question": "What is the difference between @Input() and @Output()?",
+    "answer": "@Input() passes data from parent to child component. @Output() emits events from child to parent using EventEmitter."
+  },
+  {
+    "id": 88,
+    "question": "What is ViewChild?",
+    "answer": "@ViewChild lets a parent component access a child component, directive, or DOM element directly in the class using a template reference variable."
+  },
+  {
+    "id": 89,
+    "question": "What is the difference between Template-driven and Reactive forms?",
+    "answer": "Template-driven: logic in the template using ngModel, simpler but less scalable. Reactive: logic in the component class using FormGroup/FormControl, more powerful and testable."
+  },
+  {
+    "id": 90,
+    "question": "What is an Observable in Angular?",
+    "answer": "An Observable is a stream of asynchronous data from RxJS. Angular uses them heavily for HTTP requests, event handling, and routing. Subscribe to receive emitted values."
+  },
+  {
+    "id": 91,
+    "question": "What is the async pipe?",
+    "answer": "A built-in Angular pipe that automatically subscribes to an Observable or Promise and returns the latest value. It also auto-unsubscribes when the component is destroyed."
+  },
+  {
+    "id": 92,
+    "question": "What is the difference between Subject, BehaviorSubject, and ReplaySubject?",
+    "answer": "Subject: emits to current subscribers only. BehaviorSubject: holds a current value and emits it to new subscribers immediately. ReplaySubject: replays a set number of past emissions to new subscribers."
+  },
+  {
+    "id": 93,
+    "question": "What is lazy loading in Angular?",
+    "answer": "Loading feature modules only when their route is visited, instead of at startup. Configured using loadChildren in the router, reducing initial bundle size."
+  },
+  {
+    "id": 94,
+    "question": "What is Angular Router and how do you define routes?",
+    "answer": "Angular Router enables navigation between views. Routes are defined as an array: { path: 'home', component: HomeComponent } and passed to RouterModule.forRoot(routes)."
+  },
+  {
+    "id": 95,
+    "question": "What is a Route Guard?",
+    "answer": "An interface that controls navigation. Types: CanActivate (block access), CanDeactivate (prevent leaving), CanLoad (prevent lazy module loading), Resolve (pre-fetch data)."
+  },
+  {
+    "id": 96,
+    "question": "What is Change Detection in Angular?",
+    "answer": "The mechanism by which Angular checks if the component's data has changed and updates the DOM accordingly. Runs top-down through the component tree."
+  },
+  {
+    "id": 97,
+    "question": "What is ChangeDetectionStrategy.OnPush?",
+    "answer": "An optimization that tells Angular to only run change detection for a component when its @Input() references change, an event originates from it, or async pipe emits."
+  },
+  {
+    "id": 98,
+    "question": "What is the difference between ngOnInit and the constructor?",
+    "answer": "Constructor is for DI and basic initialization — Angular hasn't set up inputs yet. ngOnInit runs after @Input() values are set and is the right place for initialization logic."
+  },
+  {
+    "id": 99,
+    "question": "What are the Angular lifecycle hooks in order?",
+    "answer": "ngOnChanges → ngOnInit → ngDoCheck → ngAfterContentInit → ngAfterContentChecked → ngAfterViewInit → ngAfterViewChecked → ngOnDestroy"
+  },
+  {
+    "id": 100,
+    "question": "What is the difference between a pure and impure pipe?",
+    "answer": "Pure pipes only re-execute when the input reference changes (default, performant). Impure pipes re-execute on every change detection cycle — use sparingly as they hurt performance."
+  },
+  {
+    "id": 101,
+    "question": "What is the Angular Zone (NgZone)?",
+    "answer": "NgZone wraps async operations and automatically triggers change detection when they complete. You can use runOutsideAngular() to run code without triggering change detection."
+  },
+  {
+    "id": 102,
+    "question": "What is Content Projection?",
+    "answer": "A way to pass template content from a parent into a child component using <ng-content>. Supports multi-slot projection with select attribute."
+  },
+  {
+    "id": 103,
+    "question": "What is the difference between ViewEncapsulation modes?",
+    "answer": "Emulated (default): scoped styles via attributes. None: global styles, no encapsulation. ShadowDom: native browser Shadow DOM encapsulation."
+  },
+  {
+    "id": 104,
+    "question": "What is a Resolver in Angular?",
+    "answer": "A route resolver pre-fetches data before a route is activated, ensuring the component always receives the data it needs on init via ActivatedRoute."
+  },
+  {
+    "id": 105,
+    "question": "What is the difference between switchMap, mergeMap, and concatMap?",
+    "answer": "switchMap: cancels previous inner observable when a new one arrives. mergeMap: runs all concurrently. concatMap: queues and runs one at a time in order."
+  },
+  {
+    "id": 106,
+    "question": "What are Standalone Components in Angular?",
+    "answer": "Introduced in Angular 14, standalone components don't need to be declared in an NgModule. They use imports directly in the @Component decorator, simplifying the architecture."
+  },
+  {
+    "id": 107,
+    "question": "What is the inject() function in Angular?",
+    "answer": "A functional API introduced in Angular 14+ to inject dependencies outside of a constructor, usable in standalone functions, guards, resolvers, and custom hooks."
+  },
+  {
+    "id": 108,
+    "question": "What are Angular Signals?",
+    "answer": "Introduced in Angular 16, Signals are a reactive primitive for state management. They provide fine-grained reactivity without RxJS, using signal(), computed(), and effect()."
+  }
+]

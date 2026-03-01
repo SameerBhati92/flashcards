@@ -1,0 +1,322 @@
+[
+  {
+    "id": 3457,
+    "question": "What language is React based on?",
+    "answer": "JavaScript"
+  },
+  {
+    "id": 7336,
+    "question": "What are the building blocks of React apps?",
+    "answer": "Components"
+  },
+  {
+    "id": 8832,
+    "question": "What's the name of the syntax we use to describe a UI in React?",
+    "answer": "JSX"
+  },
+  {
+    "id": 1297,
+    "question": "How to pass data from parent to child components?",
+    "answer": "Props"
+  },
+  {
+    "id": 9103,
+    "question": "How to give components memory?",
+    "answer": "useState hook"
+  },
+  {
+    "id": 2002,
+    "question": "What do we call an input element that is completely synchronised with state?",
+    "answer": "Controlled element"
+  },
+  {
+    "id": 1,
+    "question": "How to pass data from parent to child components?",
+    "answer": "Props"
+  },
+  {
+    "id": 2,
+    "question": "What hook is used to manage state in functional components?",
+    "answer": "useState"
+  },
+  {
+    "id": 3,
+    "question": "What hook is used to perform side effects in functional components?",
+    "answer": "useEffect"
+  },
+  {
+    "id": 4,
+    "question": "What is the virtual DOM?",
+    "answer": "A lightweight in-memory representation of the real DOM that React uses to optimize updates by diffing changes before applying them to the actual DOM."
+  },
+  {
+    "id": 5,
+    "question": "What is JSX?",
+    "answer": "A syntax extension for JavaScript that looks like HTML and gets compiled to React.createElement() calls."
+  },
+  {
+    "id": 6,
+    "question": "What is the purpose of keys in React lists?",
+    "answer": "Keys help React identify which items have changed, been added, or removed, enabling efficient re-rendering."
+  },
+  {
+    "id": 7,
+    "question": "What is a controlled component?",
+    "answer": "A form element whose value is controlled by React state, making React the single source of truth."
+  },
+  {
+    "id": 8,
+    "question": "What is an uncontrolled component?",
+    "answer": "A form element that stores its own state internally in the DOM, accessed via refs."
+  },
+  {
+    "id": 9,
+    "question": "What does useRef hook do?",
+    "answer": "It returns a mutable ref object that persists across renders and can hold a reference to a DOM element or any mutable value without triggering re-renders."
+  },
+  {
+    "id": 10,
+    "question": "What is the Context API used for?",
+    "answer": "To share state/data globally across components without prop drilling."
+  },
+  {
+    "id": 11,
+    "question": "What hook is used to consume context?",
+    "answer": "useContext"
+  },
+  {
+    "id": 12,
+    "question": "What is useReducer used for?",
+    "answer": "Managing complex state logic, similar to Redux. It takes a reducer function and initial state, returning the current state and a dispatch function."
+  },
+  {
+    "id": 13,
+    "question": "What is useMemo used for?",
+    "answer": "Memoizing expensive computed values so they are only recalculated when their dependencies change."
+  },
+  {
+    "id": 14,
+    "question": "What is useCallback used for?",
+    "answer": "Memoizing a function so it is not recreated on every render, useful when passing callbacks to child components."
+  },
+  {
+    "id": 15,
+    "question": "What is the difference between useMemo and useCallback?",
+    "answer": "useMemo memoizes a computed value, while useCallback memoizes a function reference."
+  },
+  {
+    "id": 16,
+    "question": "What is a Higher-Order Component (HOC)?",
+    "answer": "A function that takes a component and returns a new enhanced component, used to reuse component logic."
+  },
+  {
+    "id": 17,
+    "question": "What are React Fragments?",
+    "answer": "A way to group multiple elements without adding extra DOM nodes, using <></> or <React.Fragment>."
+  },
+  {
+    "id": 18,
+    "question": "What is prop drilling?",
+    "answer": "Passing props through multiple intermediate components that don't need the data just to reach a deeply nested child."
+  },
+  {
+    "id": 19,
+    "question": "What is lazy loading in React?",
+    "answer": "Dynamically importing components using React.lazy() and Suspense to split code and improve performance."
+  },
+  {
+    "id": 20,
+    "question": "What is React.memo?",
+    "answer": "A HOC that prevents a functional component from re-rendering if its props haven't changed."
+  },
+  {
+    "id": 21,
+    "question": "What are the phases of the React component lifecycle?",
+    "answer": "Mounting, Updating, and Unmounting."
+  },
+  {
+    "id": 22,
+    "question": "How do you run code only once after the component mounts?",
+    "answer": "By passing an empty dependency array [] to useEffect."
+  },
+  {
+    "id": 23,
+    "question": "What is reconciliation in React?",
+    "answer": "The process by which React compares the new virtual DOM with the previous one and updates only the changed parts in the real DOM."
+  },
+  {
+    "id": 24,
+    "question": "What is a React Portal?",
+    "answer": "A way to render children into a DOM node outside the parent component's DOM hierarchy using ReactDOM.createPortal()."
+  },
+  {
+    "id": 25,
+    "question": "What is an Error Boundary?",
+    "answer": "A class component that catches JavaScript errors anywhere in its child component tree and displays a fallback UI."
+  },
+  {
+    "id": 26,
+    "question": "What is the difference between state and props?",
+    "answer": "Props are passed from parent to child and are read-only. State is managed within the component and can be updated."
+  },
+  {
+    "id": 27,
+    "question": "What is the StrictMode in React?",
+    "answer": "A development tool that highlights potential problems by intentionally double-invoking certain lifecycle methods and hooks."
+  },
+  {
+    "id": 28,
+    "question": "What is the difference between a class component and a functional component?",
+    "answer": "Class components use lifecycle methods and this.state. Functional components use hooks and are simpler, now the preferred approach."
+  },
+  {
+    "id": 29,
+    "question": "How do you pass a function from parent to child?",
+    "answer": "By passing it as a prop."
+  },
+  {
+    "id": 30,
+    "question": "What is the purpose of the dependency array in useEffect?",
+    "answer": "It controls when the effect runs — it re-runs only when one of the listed dependencies changes."
+  },
+  {
+    "id": 31,
+    "question": "What is the cleanup function in useEffect?",
+    "answer": "A function returned from useEffect that runs before the component unmounts or before the effect re-runs, used to clear timers, subscriptions, etc."
+  },
+  {
+    "id": 32,
+    "question": "What is React Router used for?",
+    "answer": "Handling client-side navigation and routing in React applications."
+  },
+  {
+    "id": 33,
+    "question": "What hook is used to access the current URL params in React Router?",
+    "answer": "useParams"
+  },
+  {
+    "id": 34,
+    "question": "What is code splitting?",
+    "answer": "Breaking a large JavaScript bundle into smaller chunks that are loaded on demand, improving initial load performance."
+  },
+  {
+    "id": 35,
+    "question": "What is the difference between useEffect and useLayoutEffect?",
+    "answer": "useLayoutEffect fires synchronously after DOM mutations but before the browser paints, while useEffect fires asynchronously after the paint."
+  },
+  {
+    "id": 51,
+    "question": "What is React and what are its key features?",
+    "answer": "React is a JavaScript library for building UIs. Key features: Virtual DOM, component-based architecture, unidirectional data flow, JSX syntax, and reusable components."
+  },
+  {
+    "id": 52,
+    "question": "What is the difference between React and a framework like Angular?",
+    "answer": "React is a view library (only handles UI), while Angular is a full framework with built-in routing, forms, HTTP, etc. React gives more flexibility but requires assembling your own stack."
+  },
+  {
+    "id": 53,
+    "question": "Can you update props inside a child component?",
+    "answer": "No. Props are read-only. To update data, the parent must pass a function as a prop that the child can call to request a state change."
+  },
+  {
+    "id": 54,
+    "question": "What happens when setState/useState setter is called?",
+    "answer": "React schedules a re-render of the component with the new state value. State updates are asynchronous and batched for performance."
+  },
+  {
+    "id": 55,
+    "question": "What is the difference between createElement and JSX?",
+    "answer": "JSX is syntactic sugar that compiles down to React.createElement() calls. <div className='box' /> becomes React.createElement('div', { className: 'box' })."
+  },
+  {
+    "id": 56,
+    "question": "What is batching in React?",
+    "answer": "React groups multiple state updates into a single re-render for performance. In React 18, batching works automatically even inside async functions and event handlers."
+  },
+  {
+    "id": 57,
+    "question": "What is the difference between controlled and uncontrolled components? When would you use each?",
+    "answer": "Controlled: React manages the value via state — better for validation and dynamic forms. Uncontrolled: DOM manages the value via refs — better for simple forms or integrating with non-React code."
+  },
+  {
+    "id": 58,
+    "question": "How does React handle events differently from the DOM?",
+    "answer": "React uses Synthetic Events — a cross-browser wrapper around native events. Events are delegated to the root rather than individual DOM nodes, improving performance."
+  },
+  {
+    "id": 59,
+    "question": "What is the difference between useEffect and useLayoutEffect? When would you use useLayoutEffect?",
+    "answer": "useLayoutEffect fires synchronously before the browser paints. Use it when you need to measure DOM elements or prevent visual flicker, e.g. tooltips that need to reposition based on DOM size."
+  },
+  {
+    "id": 60,
+    "question": "What is the purpose of forwardRef?",
+    "answer": "It allows a parent component to pass a ref down to a child component's DOM element. Used when building reusable input or UI library components."
+  },
+  {
+    "id": 61,
+    "question": "What is the difference between React.memo, useMemo, and useCallback?",
+    "answer": "React.memo: prevents component re-render if props unchanged. useMemo: memoizes a computed value. useCallback: memoizes a function reference. All are performance optimizations."
+  },
+  {
+    "id": 62,
+    "question": "How would you lift state up and why?",
+    "answer": "Move shared state to the closest common ancestor of the components that need it, then pass it down via props. This keeps state in sync across sibling components."
+  },
+  {
+    "id": 63,
+    "question": "What are render props?",
+    "answer": "A pattern where a component receives a function as a prop and calls it to determine what to render. Useful for sharing logic — largely replaced by custom hooks."
+  },
+  {
+    "id": 64,
+    "question": "What is React Fiber?",
+    "answer": "The reconciliation engine introduced in React 16. It breaks rendering into units of work that can be paused, prioritized, and resumed — enabling concurrent features."
+  },
+  {
+    "id": 65,
+    "question": "What is Concurrent Mode in React?",
+    "answer": "A set of features in React 18 that allow rendering to be interruptible. React can work on multiple tasks simultaneously, keeping the UI responsive during heavy updates."
+  },
+  {
+    "id": 66,
+    "question": "What is the useTransition hook?",
+    "answer": "It marks a state update as non-urgent, letting React keep the UI responsive. Returns [isPending, startTransition]. Useful for search filtering, tab switching, etc."
+  },
+  {
+    "id": 67,
+    "question": "What is useDeferredValue?",
+    "answer": "It defers re-rendering a part of the UI with a new value until more urgent updates are done. Similar to useTransition but for values you don't control (e.g. from props)."
+  },
+  {
+    "id": 68,
+    "question": "What is hydration in React?",
+    "answer": "The process of attaching React event listeners to server-rendered HTML. React 'hydrates' the static markup, making it interactive without re-rendering the DOM from scratch."
+  },
+  {
+    "id": 69,
+    "question": "What is the difference between SSR, SSG, and CSR?",
+    "answer": "CSR: rendered in browser via JS. SSR: HTML generated on the server per request (e.g. Next.js getServerSideProps). SSG: HTML generated at build time (e.g. getStaticProps). SSG is fastest, SSR is most dynamic."
+  },
+  {
+    "id": 70,
+    "question": "How do you optimize a React app with large lists?",
+    "answer": "Use virtualization libraries like react-window or react-virtual. They only render items currently visible in the viewport instead of the entire list."
+  },
+  {
+    "id": 71,
+    "question": "What is the difference between useRef and createRef?",
+    "answer": "createRef creates a new ref on every render — suited for class components. useRef persists the same ref across renders — suited for functional components."
+  },
+  {
+    "id": 72,
+    "question": "What is the Compound Component pattern?",
+    "answer": "A pattern where a parent component shares implicit state with its children via Context. e.g. <Tabs>, <Tabs.List>, <Tabs.Panel> — children work together without explicit prop passing."
+  },
+  {
+    "id": 73,
+    "question": "What is Suspense in React and how does it work?",
+    "answer": "Suspense lets you declaratively wait for async operations (lazy loading, data fetching). It shows a fallback UI until the child resolves. Works with React.lazy() and data-fetching libraries like Relay."
+  }
+]
